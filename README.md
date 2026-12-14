@@ -12,5 +12,5 @@ No runtime logic: `src/index.ts` is an empty activation because the host loads e
 When refreshing the skill, copy `SKILL.md` and `references/` from the installed ego lite (`~/.local/share/ego/ego-skills`). Do not copy `learnings/`; those are site-specific scripts that track ego versions.
 
 ```bash
-npm install && npm run check && npm run build
+pnpm install --frozen-lockfile && pnpm run check && pnpm run build
 ```
